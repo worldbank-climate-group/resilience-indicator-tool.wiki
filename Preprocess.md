@@ -1,4 +1,4 @@
-### The preprocess script
+### The preprocess script usage
 ```
 Usage: index.js [--config config.js, --clean, --clean-web, --svg, --web, --topojson]
 
@@ -13,6 +13,12 @@ Options:
   --merge-model, -m  Merge map and model data into single topojson file[boolean]
   --help             Show help                                         [boolean]
 ```
+
+To generate the web files for the **world** instance of the model change to the ```preprocess``` directory:
+
+    $ cd preprocess
+    $ ./index.js --clean-web
+    $ ./index.js --config world/config.js --web
 
 ### Preparing input DataFrame CSV's
 
