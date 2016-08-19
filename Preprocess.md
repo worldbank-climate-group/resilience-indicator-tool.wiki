@@ -1,6 +1,6 @@
 ### The preprocess script
 ```
-Usage: index.js [--config config.js, --clean, --svg, --web, --topojson]
+Usage: index.js [--config config.js, --clean, --clean-web, --svg, --web, --topojson]
 
 Options:
   --config, -c       The preprocess configuration file                 [string]
