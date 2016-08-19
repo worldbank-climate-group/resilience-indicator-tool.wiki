@@ -16,3 +16,6 @@ Image magik, node, miniconda3
     grunt build
     pm2 start bin/www --name world
 
+#### Running the application
+Uses pm2 process
+
