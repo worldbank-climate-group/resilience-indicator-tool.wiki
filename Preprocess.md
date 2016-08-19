@@ -14,7 +14,7 @@ Options:
   --help             Show help                                         [boolean]
 ```
 
-To generate the web files for the **world** instance of the model change to the ```preprocess``` directory:
+To generate the web files for the **world** instance of the model, change to the ```preprocess``` directory:
 
     $ cd preprocess
     $ ./index.js --clean-web
