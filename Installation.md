@@ -42,5 +42,3 @@ Install **miniconda3** as per instructions [here](http://conda.pydata.org/minico
     pm2 start bin/www --name world | phl
 
 If you want to run both versions simultaneously, change the port number in either ```world/bin/www``` or ```phl/bin/www```, for example to ```3001```
-
-
