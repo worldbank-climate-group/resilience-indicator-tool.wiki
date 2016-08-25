@@ -1,10 +1,15 @@
-## Operating system dependencies
+## Install operating system dependencies
 
-Image magik, node, miniconda3
+    sudo apt-get install imagemagick
+    sudo apt-get install nodejs
+    sudo apt-get install npm
+    npm install pm2@latest -g
 
-### To install the application:
+Install miniconda3 as per instructions [here](http://conda.pydata.org/docs/install/quick.html)
 
-#### World version
+### Install the Resilience Indicator Tool
+
+#### Install world version
 
     git clone https://github.com/worldbank-climate-group/resilience-indicator-tool.git world
     cd world
@@ -14,7 +19,11 @@ Image magik, node, miniconda3
     ./index.js --config world/config.js --web
     cd ..
     grunt build
-    pm2 start bin/www --name world
+
+#### Install conda environment
+
+    conda env create -f conda.yml
+
 
 #### Running the application
 Uses pm2 process
