@@ -3,6 +3,7 @@
     sudo apt-get install imagemagick
     sudo apt-get install nodejs
     sudo apt-get install npm
+    npm install nodemon -g
     npm install pm2@latest -g
 
 Install **miniconda3** as per instructions [here](http://conda.pydata.org/miniconda.html).
